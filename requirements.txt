@@ -1,0 +1,3 @@
+pyspark
+websocket-client
+pandas
